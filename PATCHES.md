@@ -1,14 +1,14 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **6 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.1** (`main`) · **6 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
 ## ASL Bloom (com.toleio.us)
 
-**Supported versions:** `1.36.63`
+**Supported versions:** `1.36.92`
 
-Use the XAPK matching your device architecture.
+Download the arm64 XAPK from APKPure. This build's version code is 900.
 
 | Patch | Details |
 |---|---|
@@ -18,9 +18,9 @@ Use the XAPK matching your device architecture.
 
 ## Expand (org.monroeinstitute.expand)
 
-**Supported versions:** `2.1.1`
+**Supported versions:** `2.5.0`
 
-Download the arm64 XAPK from APKPure (not APKMirror). Use Morphe’s file picker if Continue opens Google.
+Download the XAPK from APKPure (not APKMirror). This build's version code is 854. Use Morphe’s file picker if Continue opens Google.
 
 | Patch | Details |
 |---|---|

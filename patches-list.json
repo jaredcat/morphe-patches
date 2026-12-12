@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "patches": [
     {
       "name": "Disable Analytics",
@@ -18,13 +18,14 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.1.1",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 841
+                "ARM64_V8A": 854,
+                "ARMEABI_V7A": 854
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "Download the arm64 XAPK from APKPure (not APKMirror). Use Morphe’s file picker if Continue opens Google."
+              "description": "Download the XAPK from APKPure (not APKMirror). This build's version code is 854. Use Morphe’s file picker if Continue opens Google."
             }
           ]
         }
@@ -78,13 +79,14 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.1.1",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 841
+                "ARM64_V8A": 854,
+                "ARMEABI_V7A": 854
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "Download the arm64 XAPK from APKPure (not APKMirror). Use Morphe’s file picker if Continue opens Google."
+              "description": "Download the XAPK from APKPure (not APKMirror). This build's version code is 854. Use Morphe’s file picker if Continue opens Google."
             }
           ]
         }
@@ -107,14 +109,13 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.36.63",
+              "version": "1.36.92",
               "versionCodes": {
-                "ARM64_V8A": 871,
-                "ARMEABI_V7A": 871
+                "ARM64_V8A": 900
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "Use the XAPK matching your device architecture."
+              "description": "Download the arm64 XAPK from APKPure. This build's version code is 900."
             }
           ]
         }
