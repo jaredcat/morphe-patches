@@ -23,8 +23,8 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**ASL Bloom**](PATCHES.md#asl-bloom-comtoleious) | 1 | `1.36.63` | [`com.toleio.us`](https://play.google.com/store/apps/details?id=com.toleio.us) |
-| 2 | [**Expand**](PATCHES.md#expand-orgmonroeinstituteexpand) | 2 | `2.1.1` | [`org.monroeinstitute.expand`](https://play.google.com/store/apps/details?id=org.monroeinstitute.expand) |
+| 1 | [**ASL Bloom**](PATCHES.md#asl-bloom-comtoleious) | 1 | `1.36.92` | [`com.toleio.us`](https://play.google.com/store/apps/details?id=com.toleio.us) |
+| 2 | [**Expand**](PATCHES.md#expand-orgmonroeinstituteexpand) | 2 | `2.5.0` | [`org.monroeinstitute.expand`](https://play.google.com/store/apps/details?id=org.monroeinstitute.expand) |
 | 3 | [**Lumenate**](PATCHES.md#lumenate-comlumenatelumenateaa) | 1 | `7.4.0` | [`com.lumenate.lumenateaa`](https://play.google.com/store/apps/details?id=com.lumenate.lumenateaa) |
 | 4 | [**OfferUp**](PATCHES.md#offerup-comofferup) | 1 | `2026.38.0` | [`com.offerup`](https://play.google.com/store/apps/details?id=com.offerup) |
 | 5 | [**Sweepy**](PATCHES.md#sweepy-appsweepysweepy) | 1 | `6.1.3` | [`app.sweepy.sweepy`](https://play.google.com/store/apps/details?id=app.sweepy.sweepy) |
