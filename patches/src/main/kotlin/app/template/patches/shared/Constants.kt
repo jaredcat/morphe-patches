@@ -48,7 +48,7 @@ object Constants {
     )
 
     /**
-     * Lumenate — APKPure XAPK (base + arm64 + density). Patches tested on 7.1.3 (394).
+     * Lumenate — APKPure XAPK (base + arm64 + density). Patches tested on 7.4.0 (415).
      * Same download caveat as Expand: prefer APKPure + file picker over Manager web-search.
      */
     val COMPATIBILITY_LUMENATE = Compatibility(
@@ -58,8 +58,8 @@ object Constants {
         appIconColor = 0x1AABB8,
         targets = listOf(
             AppTarget(
-                version = "7.1.3",
-                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 394),
+                version = "7.4.0",
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 415),
                 description = "Download the arm64 XAPK from APKPure (not APKMirror). " +
                     "Use Morphe’s file picker if Continue opens Google.",
             ),

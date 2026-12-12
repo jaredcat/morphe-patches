@@ -1,7 +1,8 @@
 package app.template.patches.aslbloom
 
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceFile
 import app.template.patches.shared.Constants.COMPATIBILITY_ASL_BLOOM
 import java.security.MessageDigest
 
@@ -14,7 +15,7 @@ import java.security.MessageDigest
  * the bytecode layout unchanged.
  */
 @Suppress("unused")
-val unlockPremiumPatch = rawResourcePatch(
+val unlockPremiumPatch = patch(
     name = "Unlock Premium",
     description = "Unlocks ASL Bloom Premium lessons and features.",
     default = true,
@@ -23,7 +24,7 @@ val unlockPremiumPatch = rawResourcePatch(
 
     execute {
         val bundlePath = "assets/index.android.bundle"
-        val bundle = get(bundlePath)
+        val bundle = resourceFile(bundlePath)
         if (!bundle.exists()) {
             throw PatchException(
                 "$bundlePath missing. Use the APKPure XAPK containing the Hermes bundle.",
