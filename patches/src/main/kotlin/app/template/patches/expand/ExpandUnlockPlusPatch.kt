@@ -1,7 +1,8 @@
 package app.template.patches.expand
 
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceFile
 import app.template.patches.shared.Constants.COMPATIBILITY_EXPAND
 import java.security.MessageDigest
 import java.util.UUID
@@ -19,7 +20,7 @@ import java.util.UUID
  * from `decompiled/expand-hasm/instruction.hasm`; offsets are never hard-coded.
  */
 @Suppress("unused")
-val unlockPlusPatch = rawResourcePatch(
+val unlockPlusPatch = patch(
     name = "Unlock Plus",
     description = "Unlocks Expand Plus without a subscription.",
     default = true,
@@ -28,7 +29,7 @@ val unlockPlusPatch = rawResourcePatch(
 
     execute {
         val bundlePath = "assets/index.android.bundle"
-        val bundle = get(bundlePath)
+        val bundle = resourceFile(bundlePath)
         if (!bundle.exists()) {
             throw PatchException(
                 "$bundlePath missing. Use a base/merged APK that includes the Hermes bundle.",
@@ -367,7 +368,7 @@ val unlockPlusPatch = rawResourcePatch(
         // unpatched bundle copied by an earlier install. Give this modified embedded update a
         // deterministic ID based on its digest and a fresh commit time so Expo imports it.
         val manifestPath = "assets/app.manifest"
-        val manifest = get(manifestPath)
+        val manifest = resourceFile(manifestPath)
         if (!manifest.exists()) {
             throw PatchException("$manifestPath missing; cannot refresh the Expo update identity.")
         }
